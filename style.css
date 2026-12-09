@@ -1,0 +1,56 @@
+h1 {
+    font-size: 50px;
+    font-weight: 1000;
+    color: black;
+    text-align: center;
+    text-shadow:
+        1px 1px 2px white,
+        0 0 8px silver,
+        0 0 15px white;
+}
+
+body {
+    background: linear-gradient(
+        135deg,
+        #FFFFFF,
+        #C0C0C0,
+        #F8F8F8,
+        #A9A9A9,
+        #FFFFFF
+    );
+}
+
+input {
+    font-size: 24px;
+    width: 250px;
+    height: 50px;
+    background-color: white;
+    border: 4px solid black;
+    border-radius: 12px;
+    text-align: right;
+    font-weight: 500;
+}
+
+input[type="button"] {
+    width: 100px;
+    height: 50px;
+    background: linear-gradient(to bottom, #FFD700, #DAA520);
+    color: black;
+    border: 4px solid black;
+    border-radius: 12px;
+    font-weight: bold;
+}
+
+#display {
+    display: block;
+    margin: 20px auto;
+}
+
+.buttons {
+    display: grid;
+    grid-template-columns: repeat(3, 100px);
+    gap: 10px;
+    width: 320px;
+    margin: auto;
+}
+```
